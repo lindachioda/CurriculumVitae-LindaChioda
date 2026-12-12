@@ -114,12 +114,14 @@ main p {
 
 .progetti {
   display: flex;
-  gap: 15px;
+  flex-wrap: wrap;
+  gap: 30px;
   width: 100%;
 }
 
 .progetto {
-  width: 100%;
+  width: calc(50% - 15px);
+  box-sizing: border-box;
   background-color: #d2f4df;
   border-left: 6px solid #288547;
   text-decoration: none;
